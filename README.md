@@ -20,6 +20,17 @@ and keep a holdout I touch once. When a result dies out of sample, I report that
 
 ### Selected research
 
+[**Do volatility-managed factors survive out of sample?**](https://github.com/PGowtham001/vol_managed_factors) · *Python, statsmodels, public data*
+
+A 2017 paper shows that holding less of a stock factor after volatile months raises its
+risk-adjusted return. I reproduce it on its own period, then test it on later years and other
+regions, with trading costs and a test plan committed before the results.
+
+- The average gain does **not** survive costs: −0.18 Sharpe in the US since 2016, and zero across 18 factors
+  in Europe, Japan and Asia Pacific.
+- Momentum outside the US is the exception (+0.40 Sharpe after costs), though most of that came before 2016.
+- Fully reproducible: free data, and tests that include a check for look-ahead.
+
 [**Stock-futures carry on NSE**](https://github.com/PGowtham001/nse_futures_carry) · *Python, pandas, parquet*
 
 Is the dividend-adjusted futures basis on Indian single stocks a borrow fee that a systematic
