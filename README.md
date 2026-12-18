@@ -58,4 +58,8 @@ high-funding alts beat doing it on BTC and ETH? Universe of 865 perps, including
 
 - NISM Series VIII, Equity Derivatives ([certificate](certificates/NISM_Series_VIII_Equity_Derivatives.pdf), valid to May 2027)
 - NISM Series XVI, Commodity Derivatives ([certificate](certificates/NISM_Series_XVI_Commodity_Derivatives.pdf), valid to May 2029)
+- Udemy: [Deep Learning A-Z](https://www.udemy.com/certificate/UC-7e053caa-5276-454c-ab0f-3b4a75752ac4/) (Jan 2026)
+- Udemy: [Machine Learning A-Z: AI, Python & R](https://www.udemy.com/certificate/UC-6b332204-b61d-4f26-967e-72cc075e227a/) (Sep 2025)
+- Udemy: [Python for Data Science and Machine Learning Bootcamp](https://www.udemy.com/certificate/UC-0e07b4e2-f734-4e87-ad92-60d2f453203c/) (May 2025)
+- Udemy: [The Ultimate Pandas Bootcamp: Advanced Python Data Analysis](https://www.udemy.com/certificate/UC-dfd3f88b-85fe-491d-a972-c077fe98709b/) (Mar 2025)
 - B.Tech, Computer Science and Engineering (Artificial Intelligence), Parul University, 2020–2024
